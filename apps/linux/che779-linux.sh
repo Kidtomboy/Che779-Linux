@@ -209,7 +209,9 @@ doctor
 
 # ═════════════ LINUX ═════════════
 run_linux(){
-  local HOME_DIR="$HOME/.che779" SHARE="$HOME/che779_share_${CHE_VARIANT}" GAMES="$HOME/Che779Games"
+  # từ 1.4.0 mỗi bản có thư mục dữ liệu riêng: V1 = Che779-Emulator, V2 = Che779-EmulatorV2
+  local APPD="Che779-Emulator"; [ "$CHE_VARIANT" = "v2" ] && APPD="Che779-EmulatorV2"
+  local HOME_DIR="$HOME/.che779/$APPD" SHARE="$HOME/che779_share_${CHE_VARIANT}" GAMES="$HOME/Che779Games"
   head1 "Chuẩn bị (Linux)"
   # Java
   if ! command -v java >/dev/null; then

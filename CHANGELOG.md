@@ -2,6 +2,11 @@
 
 Chỉ ghi những gì **phiên bản hiện tại** có. Lịch sử các bản trước không còn được lưu ở đây.
 
+## [1.4.0] — đang phát triển (chưa phát hành; Linux/Termux thật: `NOT_RUN`)
+
+- **Dữ liệu tách V1/V2:** `~/.che779/Che779-Emulator` (V1) và `~/.che779/Che779-EmulatorV2` (V2); script Linux/Termux tạo sẵn `filesystem/` đúng thư mục; dữ liệu cũ ở `~/.che779` được chép sang lần đầu chạy (không xóa bản cũ).
+- **Ghim lại P1/P2 ở 1.4.0:** ghi nguyên tử + sao lưu 5 bản, mã hóa mật khẩu proxy, menu dữ liệu (xuất/nhập .zip, khôi phục), menu **Xem** + F11 ở V2 (xem CHANGELOG P1/P2).
+
 ## [1.3.1] — Bản phát hành
 
 - **Nhật ký build:** CI Linux và CI Termux đăng log lên Release `buildlog-linux` / `buildlog-termux` kèm so sánh ghim P1/P2 với main. **Ghim P1/P2 dùng chung** ở gốc repo (`EMULATOR_V1_REF`, `EMULATOR_V2_REF`) cho cả Linux và Termux.

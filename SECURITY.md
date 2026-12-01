@@ -16,7 +16,7 @@ Nếu bạn tìm thấy lỗ hổng, **đừng đăng công khai** trong Issue. 
 
 ## Dữ liệu người dùng
 
-- Dữ liệu ở `~/.che779`, game ở `~/Che779Games`.
+- Dữ liệu ở `~/.che779/Che779-Emulator` (V1) hoặc `~/.che779/Che779-EmulatorV2` (V2), game ở `~/Che779Games`. Mật khẩu proxy trong tệp dữ liệu được mã hóa AES-GCM bằng khóa ngẫu nhiên `.key` cùng thư mục (chỉ chủ sở hữu đọc được); đây là chống lộ khi xem tệp hoặc chép tệp, không chống được tiến trình chạy cùng tài khoản.
 - Script không gửi dữ liệu của bạn ra ngoài; chỉ lệnh `--net` mới kết nối mạng để kiểm tra.
 
 ## Tải bản chính thức

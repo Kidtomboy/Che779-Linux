@@ -1,6 +1,6 @@
 name: Phát hành Linux
 
-# Linux: gắn thẻ dạng v1.3.1 (Termux có thẻ riêng termux-v*). Gắn thẻ dạng v1.3.1 (hoặc bấm chạy tay) để tự build và đưa file tải về vào trang Releases.
+# Linux: gắn thẻ dạng v1.4.0 (Termux có thẻ riêng termux-v*). Gắn thẻ dạng v1.4.0 (hoặc bấm chạy tay) để tự build và đưa file tải về vào trang Releases.
 on:
   push:
     tags: [ 'v*' ]

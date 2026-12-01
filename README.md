@@ -108,7 +108,7 @@ Cài Java bằng gói chính thức của distro: `sudo apt install default-jre`
 **Gói `.deb`** (Ubuntu / Mint / Debian):
 
 ```bash
-sudo apt install ./che779-v2_1.3.1_all.deb    # V2 (hoặc che779-v1_1.3.1_all.deb cho V1)
+sudo apt install ./che779-v2_1.4.0_all.deb    # V2 (hoặc che779-v1_1.4.0_all.deb cho V1)
 che779-v2              # Emulator V2
 che779-v1              # Emulator V1 + Remoter (nếu đã cài gói v1)
 ```
@@ -116,7 +116,7 @@ che779-v1              # Emulator V1 + Remoter (nếu đã cài gói v1)
 **Gói `.tar.gz`** (mọi distro):
 
 ```bash
-tar xzf che779-v2-1.3.1-linux.tar.gz && cd che779-v2-1.3.1-linux
+tar xzf che779-v2-1.4.0-linux.tar.gz && cd che779-v2-1.4.0-linux
 ./che779-v2            # với gói v1: ./che779-v1
 ```
 
@@ -157,8 +157,11 @@ Dành cho ai muốn chạy **Emulator V2** hoặc **Emulator V1** trên điện 
 
 | Chương trình | Dữ liệu | Game |
 |---|---|---|
-| V2 (`che779`) | `~/.che779` | `~/Che779Games` |
-| Remoter (`che779-v1`) | `~/.che779/Che779-Remoter` (cấu hình), `~/.che779/Che779-Emulator` (Emulator V1) | chọn trong Remoter |
+| V1 (`che779-v1`) | `~/.che779/Che779-Emulator` | `~/Che779Games` |
+| V2 (`che779-v2`) | `~/.che779/Che779-EmulatorV2` | `~/Che779Games` |
+| Remoter (`che779-remoter`) | `~/.che779/Che779-Remoter` (cấu hình), `~/.che779/Che779-Emulator` (Emulator V1) | chọn trong Remoter |
+
+Từ 1.4.0 V1 và V2 có thư mục dữ liệu **riêng** (trước đó dùng chung `~/.che779`). Lần đầu chạy bản mới, dữ liệu cũ ở `~/.che779` được **chép** sang thư mục riêng (bản cũ được giữ nguyên, bạn có thể xóa tay sau khi kiểm tra). Mỗi thư mục có `backup/` (5 bản gần nhất); menu **File** của Emulator có Xuất/Nhập bộ dữ liệu (.zip), Khôi phục từ sao lưu.
 
 Dữ liệu **không** ghi vào thư mục cài hay thư mục giải nén, nên cập nhật bản mới không mất dữ liệu. Khi báo lỗi, gửi file log trong thư mục dữ liệu.
 

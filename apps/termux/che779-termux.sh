@@ -219,11 +219,13 @@ run_termux(){
     [ -d "$d" ] && cp "$d"/*.jar "$GM"/ 2>/dev/null
   done
   kv "Kho game" "Download/Che779Games  ($(ls "$GM"/*.jar 2>/dev/null | wc -l) file .jar)"
+  # từ 1.4.0 mỗi bản có thư mục dữ liệu riêng bên trong Che779Data: V1 = Che779-Emulator, V2 = Che779-EmulatorV2
+  local APPD="Che779-Emulator"; [ "$CHE_VARIANT" = "v2" ] && APPD="Che779-EmulatorV2"
   local DATA="$HOME/storage/downloads/Che779Data"
-  mkdir -p "$DATA/filesystem/c/AngelChip" "$DATA/filesystem/e" 2>/dev/null || { DATA="$SHARE/data"; mkdir -p "$DATA/filesystem/c/AngelChip" "$DATA/filesystem/e"; }
+  mkdir -p "$DATA/$APPD/filesystem/c/AngelChip" "$DATA/$APPD/filesystem/e" 2>/dev/null || { DATA="$SHARE/data"; mkdir -p "$DATA/$APPD/filesystem/c/AngelChip" "$DATA/$APPD/filesystem/e"; }
   case "$DATA" in "$SHARE"/*) warn "Chưa có quyền bộ nhớ (Download): dữ liệu lưu tạm trong Termux, gỡ Termux sẽ mất. Chạy termux-setup-storage rồi chạy lại.";; esac
   kv "Dữ liệu" "$DATA"
-  kv "acc.txt" "…/filesystem/c/AngelChip/acc.txt"
+  kv "acc.txt" "…/$APPD/filesystem/c/AngelChip/acc.txt"
   local OPEN=()
   if [ -n "$FILTER" ]; then for j in "$GM"/*"$FILTER"*.jar; do [ -f "$j" ] && OPEN+=("/root/che779/games/$(basename "$j")"); done; info "Mở sẵn ${#OPEN[@]} game khớp '$FILTER'"; fi
 

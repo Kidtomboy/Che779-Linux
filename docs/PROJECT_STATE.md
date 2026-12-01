@@ -1,4 +1,4 @@
-# Trạng thái dự án (1.3.1)
+# Trạng thái dự án (1.4.0)
 
 | Hạng mục | Trạng thái |
 |---|---|
@@ -8,7 +8,7 @@
 | Máy Linux có màn hình + window manager | **Chưa thử** |
 | Fedora/Arch/Alpine/openSUSE, Wayland | **Chưa thử** |
 | Termux | Nằm ở `apps/termux/` (thẻ `termux-v*`) |
-| Đã đăng Release | Khi Cherry gắn thẻ `v1.3.1` |
+| Đã đăng Release | Khi Cherry gắn thẻ `v1.4.0` |
 
 Phụ thuộc: ghim ở `EMULATOR_V1_REF`, `EMULATOR_V2_REF` (ở gốc repo, dùng chung cho Linux và Termux).
 
