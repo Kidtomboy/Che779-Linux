@@ -5,7 +5,7 @@ Chỉ ghi những gì **phiên bản hiện tại** có. Lịch sử các bản 
 ## [1.4.0] — đang phát triển (chưa phát hành; Linux/Termux thật: `NOT_RUN`)
 
 - **Dữ liệu tách V1/V2:** `~/.che779/Che779-Emulator` (V1) và `~/.che779/Che779-EmulatorV2` (V2); script Linux/Termux tạo sẵn `filesystem/` đúng thư mục; dữ liệu cũ ở `~/.che779` được chép sang lần đầu chạy (không xóa bản cũ).
-- **Ghim lại P1/P2 ở 1.4.0:** ghi nguyên tử + sao lưu 5 bản, mã hóa mật khẩu proxy, menu dữ liệu (xuất/nhập .zip, khôi phục), menu **Xem** + F11 ở V2 (xem CHANGELOG P1/P2).
+- **Ghim lại P1/P2 ở 1.4.0** (V1 `ec42ffe`, V2 `7ec1fa8`): ghi nguyên tử + sao lưu 5 bản, mã hóa mật khẩu proxy, menu dữ liệu (xuất/nhập .zip, khôi phục), menu **Xem** + F11 ở V2 (xem CHANGELOG P1/P2).
 
 ## [1.3.1] — Bản phát hành
 
